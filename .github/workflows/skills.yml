@@ -1,8 +1,8 @@
 name: Coleta de skills
 
 on:
-  schedule:
-    - cron: "23 6 * * *"   # uma vez por dia; o GitHub pode atrasar algumas horas, o que não atrapalha aqui
+# PAUSADO 15/dez:   schedule:
+# PAUSADO 15/dez:     - cron: "23 6 * * *"   # uma vez por dia; o GitHub pode atrasar algumas horas, o que não atrapalha aqui
   workflow_dispatch:
     inputs:
       dias:

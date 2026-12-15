@@ -12,7 +12,7 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parent.parent
 LIMITES = {  # coletor: (arquivos, coluna com a data, horas sem dado novo até alarmar)
     "tendências": ("dados/trends/*.csv", "lido_em", 6),
-    "skills": ("dados/skills/repos.csv", "registrado_em", 36),
+    # "skills" saiu em 15/dez/2026: coleta pausada (ver PAUSADO).
 }
 
 
